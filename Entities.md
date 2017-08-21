@@ -1,5 +1,6 @@
 |            Param           |                                             Description                                             |
 |:--------------------------:|:---------------------------------------------------------------------------------------------------:|
+| ce_spawner                 | Spawner of custom entities. Using for spawn hwn_item_pumpkin.                                       |
 | hwn_boss_target            | Boss spawner.                                                                                       |
 | hwn_gift_target            | Gift spawner.                                                                                       |
 | hwn_item_pumpkin           | Pumpkin item for collector gamemode.                                                                |
@@ -12,3 +13,11 @@
 | hwn_prop_explosive_pumpkin | Explosive pumpkin. Explode and damage player in radius after hit.                                   |
 | hwn_prop_jackolantern      | Jack'o'Lantern prop. Using as decoration.                                                           |
 | hwn_prop_vortex            | Large vortex. Not solid. Using as decoration.                                                       |
+
+### ce_spawner
+
+|  Param  |                        Description                       |
+|:-------:|:--------------------------------------------------------:|
+| ce_name | name of entity to spawn (string).                        |
+| delay   | delay before spawn (0.0 - spawn once per round) (float). |
+| impulse | Max drop velocity for entity after spawn. (float).       |
