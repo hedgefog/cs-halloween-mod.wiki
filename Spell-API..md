@@ -72,7 +72,7 @@ public OnCast(id) {}
 
 ````````
 
-### Precache resources for spell effects.
+Precache resources for spell effects.
 
 ````````
 new g_sprSpellball;
@@ -85,7 +85,7 @@ public plugin_precache()
 }
 ````````
 
-### Now we implement cast handler
+Implement cast handler
 
 You can use hwn_spell_utils to spawn spellball entity.
 
