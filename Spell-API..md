@@ -52,7 +52,7 @@ Create detonation effect.
 
 # Create your spell using spellball entity.
 
-### At first you should register your spell and save returned handler to the global variable
+At first you should register your spell and save returned handler to the global variable
 
 ````````
 #include <amxmodx>
