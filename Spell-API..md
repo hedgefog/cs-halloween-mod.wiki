@@ -29,13 +29,13 @@ Get name of spell by spell handler
 
 Create spellball entity with predefined velocity, modelindex and render color.
 
- Param      | Description                                                                       | Default Value |
-|------------|-----------------------------------------------------------------------------------|---------------|
-| owner      | Spawn origin to will be read from the owner position.                             |       -       |
-| modelindex | Model index of spellball.                                                         |       -       |
-| color      | Max len of output string.                                                         |       -       |
-| speed      | Start speed of spell ball. Direction will be generated from the owner aim vector. |      512      |
-| scale      | Scale of spellball sprite. (float)                                                |      0.25     |
+|    Param   |                                    Description                                    |        Type       | Default Value |
+|:----------:|:---------------------------------------------------------------------------------:|:-----------------:|:-------------:|
+| owner      | Spawn origin to will be read from the owner position.                             |      Integer      |               |
+| modelindex | Max len of output string.                                                         |      Integer      |               |
+| color      | Max len of output string.                                                         | Integer Array [3] |               |
+| speed      | Start speed of spell ball. Direction will be generated from the owner aim vector. |      Integer      |      512      |
+| scale      | Scale of spellball sprite.                                                        |       Float       |      0.25     |
 
 ### UTIL_HwnSpellDetonateEffect
 
@@ -50,7 +50,7 @@ Create detonation effect.
 
 ***
 
-# Create your spell using magic ball entity.
+# Create your spell using spellball entity.
 
 ### At first you should register your spell and save returned handler to the global variable
 
