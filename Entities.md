@@ -1,4 +1,4 @@
-|            Param           |                                             Description                                             |
+|          Classname         |                                             Description                                             |
 |:--------------------------:|:---------------------------------------------------------------------------------------------------:|
 | ce_spawner                 | Spawner of custom entities. Using for spawn hwn_item_pumpkin.                                       |
 | hwn_boss_target            | Boss spawner.                                                                                       |
