@@ -1,6 +1,5 @@
 |          Classname         |                                             Description                                             |
 |:--------------------------:|:---------------------------------------------------------------------------------------------------:|
-| ce_spawner                 | Spawner of custom entities. Using for spawn hwn_item_pumpkin.                                       |
 | hwn_boss_target            | Boss spawner.                                                                                       |
 | hwn_gift_target            | Gift spawner.                                                                                       |
 | hwn_item_pumpkin           | Pumpkin item for collector gamemode.                                                                |
@@ -14,14 +13,24 @@
 | hwn_prop_jackolantern      | Jack'o'Lantern prop. Using as decoration.                                                           |
 | hwn_prop_vortex            | Large vortex. Not solid. Using as decoration.                                                       |
 | hwn_event_handler          | Handle mod events and activate target.                                                              |
+| hwn_pumpkin_dispenser      | Drop pumpkins.                                                                                      |
 
-### ce_spawner
+### hwn_prop_jackolantern
+
+|  Flag   |                        Description                       |
+|:-------:|:--------------------------------------------------------:|
+|    1    | disable dynamic light. (recommended)                     |
+
+### hwn_pumpkin_dispenser
 
 |  Param  |                        Description                       |
 |:-------:|:--------------------------------------------------------:|
-| ce_name | name of entity to spawn (string).                        |
 | delay   | delay before spawn (0.0 - spawn once per round) (float). |
-| impulse | Max drop velocity for entity after spawn. (float).       |
+| impulse | drop velocity. (float).                                  |
+
+|  Flag   |                        Description                       |
+|:-------:|:--------------------------------------------------------:|
+|    1    | random drop direction.                                   |
 
 ### hwn_event_handler
 
