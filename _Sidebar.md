@@ -1,7 +1,3 @@
-Welcome to the Halloween Mod wiki!
-
----
-
 - [Cvars](../tree/master/doc/pages/cvars/index.md)
 - [Control](../tree/master/doc/pages/control/index.md)
 
