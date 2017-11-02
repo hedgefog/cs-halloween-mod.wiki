@@ -1,1 +1,1 @@
-Welcome to the Halloween Mod wiki!
+# Welcome to the Halloween Mod wiki!
